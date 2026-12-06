@@ -1,10 +1,549 @@
 {
-  "lastUpdated": "2026-12-04",
-  "topic": "🔥 <strong>今日主题：技能包霸榜已成常态，真正的变量在底座。</strong>今天 14 条里 10 条前天刚上过榜，firecrawl 甚至反超 Claude-BugHunter 拿到第二（+969），superpowers 第 30 次、CLI-Anything 第 15 次——前排名单两周没换过，说明需求结构稳定，注意力已经被少数枢纽项目锁定。变化发生在下面几层：markitdown 洗文档、firecrawl 洗网页是输入端，treg 把上千个付费接口折成按次计费、agentscope 用 TeamPipeline 与 ModelRouter 做编排层，FreeVideo 把本地生成压到 8GB 显存。判断：技能包的红利期还剩几个月，下一批赢家会出现在「凭据与数据源」和「编排与路由」这两层，而不是再做一个更全的技能包。",
+  "lastUpdated": "2026-12-06",
+  "topic": "🔥 <strong>今日主题：热度从「模型更强」转到「模型装在哪、界面怎么长出来」。</strong>Strata 一键装 Qwen4-35B，VoiceStudio 本地跑 646 语言的语音，unsloth 桌面版管训练和量化，连四年没进过日榜的 llama.cpp 都上来了——本地推理这条线今天占了四个坑位。另一半热度在交互层：openui 想把「模型吐界面」变成开放语言（比 JSON 省 67% token），chrome-devtools-mcp 把调试器交给 agent，i-have-adhd 只做一件事——让 agent 先说答案。判断：接下来一年真正拉开差距的不是谁的模型分高，而是谁的本地栈更省事、谁的界面生成更标准。",
   "days": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "label": "今天",
+      "icon": "",
+      "projects": [
+        {
+          "owner": "VoltAgent",
+          "name": "awesome-design-md",
+          "fullName": "VoltAgent / awesome-design-md",
+          "org": "VoltAgent",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "lang": "Markdown",
+          "langClass": "md",
+          "stars": "134,809",
+          "forks": "14,831",
+          "starsToday": "1,600",
+          "badge": "新面孔",
+          "description": "🔥 当天最高 +1,600★ —— 13.5 万★，第 2 次上榜。134 个知名网站的 DESIGN.md，拷进项目让 agent 照着生成同款界面。",
+          "problems": [
+            "<strong>AI 生成的 UI 一眼假：</strong>配色、间距、圆角每页都不一样，拼起来不像一个产品。",
+            "<strong>设计系统交付太重：</strong>Figma 导出、JSON schema、专用工具链，agent 读不进去。",
+            "<strong>口径靠嘴说：</strong>每次都要在 prompt 里重述一遍品牌规范，改一处忘一处。"
+          ],
+          "usage": [
+            "把某个品牌的 DESIGN.md 拷进仓库根目录。",
+            "对 agent 说：帮我把首页做成这个风格，它会按文档里的 token 与规则生成。",
+            "自己写一份也行，纯 Markdown，不需要任何工具。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>一个纯 Markdown 仓库拿到 13.5 万★，说明设计规范的载体正在从工具降到文本。",
+            "<strong>判断：</strong>它赢在「agent 能读」这条硬指标，Figma 那套是给人看的，不是给模型看的。",
+            "<strong>判断：</strong>134 个品牌的规范被公开拆解，这对设计外包是降维打击，也是对品牌一致性的新风险。"
+          ],
+          "tags": [
+            "design-system",
+            "markdown",
+            "agent-skills",
+            "ui",
+            "frontend"
+          ],
+          "rank": 1,
+          "count": 2
+        },
+        {
+          "owner": "mattpocock",
+          "name": "skills",
+          "fullName": "mattpocock / skills",
+          "org": "mattpocock",
+          "url": "https://github.com/mattpocock/skills",
+          "lang": "Shell",
+          "langClass": "sh",
+          "stars": "340,485",
+          "forks": "28,891",
+          "starsToday": "1,125",
+          "badge": "新面孔",
+          "description": "🔥 第 15 次上榜 —— +1,125★，34 万★。真实工程里用出来的技能包，从作者自己的 .agents 目录直接抄出来，支持插件方式安装。",
+          "problems": [
+            "<strong>技能越攒越乱：</strong>每个人一套 prompt，团队里没人知道哪条还生效。",
+            "<strong>安装方式不统一：</strong>Claude Code 用插件市场，Codex 用另一个命令，Copilot 还要改 settings。",
+            "<strong>写得出用不上：</strong>技能文档写得漂亮，实战里 agent 根本不触发。"
+          ],
+          "usage": [
+            "Claude Code：<pre><code>claude plugin install mattpocock-skills@claude-plugins-official</code></pre>",
+            "Codex：<pre><code>codex plugin marketplace add mattpocock/skills</code></pre> 再 add。",
+            "每个客户端只装一种方式，两种都装会让每个技能出现两次。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>15 次上榜、34 万★，靠的是「真实工程目录」这个可信度，不是功能清单。",
+            "<strong>判断：</strong>README 专门提醒别重复安装，这类细节是长期维护才写得出来的，抄不出来。",
+            "<strong>判断：</strong>技能包的竞争已经进入第二阶段：谁的内容被别家客户端原生收录，谁就赢。"
+          ],
+          "tags": [
+            "agent-skills",
+            "typescript",
+            "workflow",
+            "claude-code",
+            "plugins"
+          ],
+          "rank": 2,
+          "count": 15
+        },
+        {
+          "owner": "thesysdev",
+          "name": "openui",
+          "fullName": "thesysdev / openui",
+          "org": "thesysdev",
+          "url": "https://github.com/thesysdev/openui",
+          "lang": "TypeScript",
+          "langClass": "ts",
+          "stars": "18,213",
+          "forks": "1,338",
+          "starsToday": "964",
+          "badge": "新面孔",
+          "description": "🔥 让模型直接吐界面 —— +964★，1.8 万★，首登。生成式 UI 的开放标准：自研 OpenUI Lang 比 JSON 省最多 67% token，边流边渲染。",
+          "problems": [
+            "<strong>模型输出的界面碎成文本：</strong>让它画个表单，回来一段 JSON，前端还得自己拼。",
+            "<strong>token 全花在括号上：</strong>结构化 UI 用 JSON 描述，一半预算浪费在语法。",
+            "<strong>各家私有的生成式 UI：</strong>Vercel、CopilotKit 各一套，换个框架就重写。"
+          ],
+          "usage": [
+            "<pre><code>npm i @openui/core</code></pre>，React/Vue/Svelte/Angular 各有官方 runtime。",
+            "先用组件库生成 prompt 指令，模型按 OpenUI Lang 输出，前端流式渲染。",
+            "Playground 里可以直接试：openui.com/playground。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>把「生成式 UI」做成开放语言而不是某家 SDK，抢的是标准位，和 MCP 当年一个套路。",
+            "<strong>判断：</strong>省 67% token 这个卖点很硬：界面越复杂，语法开销越贵，模型输出预算就是产品体验。",
+            "<strong>判断：</strong>README 特意声明没有官方代币，说明蹭名字的已经出现了，热度是真的。"
+          ],
+          "tags": [
+            "generative-ui",
+            "streaming",
+            "open-standard",
+            "react",
+            "llm"
+          ],
+          "rank": 3,
+          "count": 1
+        },
+        {
+          "owner": "Niko1221",
+          "name": "Strata",
+          "fullName": "Niko1221 / Strata",
+          "org": "Niko1221",
+          "url": "https://github.com/Niko1221/Strata",
+          "lang": "C++",
+          "langClass": "cpp",
+          "stars": "51,996",
+          "forks": "6,023",
+          "starsToday": "804",
+          "badge": "新面孔",
+          "description": "🔥 一键把大模型装到自己电脑 —— +804★，5.2 万★，首登。Qwen4-35B-A3B 这类模型点一下就装，N 卡、AMD、Intel Arc、Apple 芯片都支持。",
+          "problems": [
+            "<strong>本地部署卡在第一步：</strong>量化档位、显存估算、驱动版本，装一晚上还在报错。",
+            "<strong>硬件挑软件：</strong>教程默认你有 N 卡，AMD 和 Intel 用户被晾在一边。",
+            "<strong>装完接不上工具：</strong>模型跑起来了，Claude Code、Codex 不知道怎么指过去。"
+          ],
+          "usage": [
+            "从 releases 下对应平台的安装包，选模型和量化档位。",
+            "硬件表写得很细：RTX 20/30/40/50、RX 7700/9000 系、Intel Arc（Linux）、M1 以上、DGX Spark。",
+            "装完在 Claude Code、Codex CLI、OpenCode、Hermes Agent 等客户端里指向本地端点。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>它把「本地跑模型」从极客爱好变成安装包，这一步的门槛降低比模型升级更影响普及。",
+            "<strong>判断：</strong>支持 Strix Halo 和 DGX Spark 说明作者盯着新硬件，这类项目的竞争力在适配速度。",
+            "<strong>判断：</strong>模型推荐表里同时列了 Unsloth 和 ISTA-DASLab，社区自发的量化生态正在成为事实标准。"
+          ],
+          "tags": [
+            "local-llm",
+            "quantization",
+            "consumer-hardware",
+            "installer",
+            "gguf"
+          ],
+          "rank": 4,
+          "count": 1
+        },
+        {
+          "owner": "debpalash",
+          "name": "VoiceStudio",
+          "fullName": "debpalash / VoiceStudio",
+          "org": "debpalash",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "lang": "Python",
+          "langClass": "py",
+          "stars": "123,535",
+          "forks": "13,841",
+          "starsToday": "756",
+          "badge": "新面孔",
+          "description": "🔥 本地版 ElevenLabs —— +756★，12.4 万★，第 6 次上榜。克隆、设计、配音、听写、转录、旁白，646 种语言，笔记本到手机都能跑。",
+          "problems": [
+            "<strong>语音合成按字收费：</strong>长视频配音的成本比剪辑还高。",
+            "<strong>素材必须上传：</strong>访谈、内部培训的音频交到云端，合规先卡住。",
+            "<strong>音色不可控：</strong>想要自己的声音，得等平台排队训练。"
+          ],
+          "usage": [
+            "从 releases 下桌面版或装 Python 包，模型下载到本地。",
+            "录音 30 秒做克隆，或直接用设计器调音色参数。",
+            "批量处理用 CLI，把长音频切段后并行转录与配音。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>12.4 万★ 说明「本地 + 多语言」这个组合在创作者市场是刚需，不是技术炫技。",
+            "<strong>判断：</strong>646 种语言这个数字在中文场景仍有短板，实际可用度要按语言分开看。",
+            "<strong>判断：</strong>它同时开了免费本地版和云端 Pro，开源项目走双轨是这两年的常规打法。"
+          ],
+          "tags": [
+            "tts",
+            "voice-clone",
+            "local-first",
+            "multilingual",
+            "audio"
+          ],
+          "rank": 5,
+          "count": 6
+        },
+        {
+          "owner": "nextlevelbuilder",
+          "name": "ui-ux-pro-max-skill",
+          "fullName": "nextlevelbuilder / ui-ux-pro-max-skill",
+          "org": "nextlevelbuilder",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "lang": "Python",
+          "langClass": "py",
+          "stars": "159,424",
+          "forks": "16,786",
+          "starsToday": "558",
+          "badge": "新面孔",
+          "description": "🔥 15.9 万★的设计技能 —— +558★，首登。v2.0 加了设计系统生成器：给项目需求，几秒钟出一套完整规范（版式、字体、配色、组件）。",
+          "problems": [
+            "<strong>审美靠运气：</strong>同一个 agent，今天出的页面像作品集，明天像模板站。",
+            "<strong>设计系统从零搭：</strong>字体阶梯、间距比例、颜色语义，没人有空从头定义。",
+            "<strong>技能不可复用：</strong>好用的设计 prompt 留在对话里，换个项目就没了。"
+          ],
+          "usage": [
+            "把技能装进 Claude Code / Cursor 等支持 Agent Skills 的客户端。",
+            "描述项目：给一家水疗品牌做官网，它会给出推荐的设计系统与版式模式。",
+            "按输出的 token 表落地，再让 agent 按这套规范生成页面。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>15.9 万★ 里有一部分是「好看」本身的价值，设计类技能第一次卖到工程类技能的量级。",
+            "<strong>判断：</strong>把设计决策输出成可复用的 token，是从「生成页面」走向「生成规范」的关键一步。",
+            "<strong>判断：</strong>13 种语言的 README 说明它在做全球分发，不是只服务英文开发者。"
+          ],
+          "tags": [
+            "design",
+            "agent-skills",
+            "design-system",
+            "ui",
+            "tokens"
+          ],
+          "rank": 6,
+          "count": 1
+        },
+        {
+          "owner": "andrewyng",
+          "name": "openworker",
+          "fullName": "andrewyng / openworker",
+          "org": "andrewyng",
+          "url": "https://github.com/andrewyng/openworker",
+          "lang": "Python",
+          "langClass": "py",
+          "stars": "20,816",
+          "forks": "3,026",
+          "starsToday": "423",
+          "badge": "新面孔",
+          "description": "🔥 吴恩达做的桌面 AI 同事 —— +423★，2.08 万★，首登。一个桌面应用加一套 Harness SDK，自带模型 key 或用 Ollama 本地跑，每个动作能不能执行由你批。",
+          "problems": [
+            "<strong>agent 权限全开太危险：</strong>读文件、发邮件、改仓库，一股脑授权出去没人敢用。",
+            "<strong>工作流散在聊天窗口：</strong>研究、写作、review 代码，每次都要重新交代背景。",
+            "<strong>自建 agent 应用太重：</strong>想做个垂直场景的 agent，得自己啃框架和沙箱。"
+          ],
+          "usage": [
+            "下载 OpenWorker 桌面版，配自己的模型 key 或本地 Ollama。",
+            "按任务给权限：哪些工具能碰，哪些动作需要你点确认。",
+            "要自己做产品，用 Harness SDK 搭，命令可以跑在 NVIDIA OpenShell 沙箱里。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>「权限与审批」被放到产品第一屏，说明 agent 落地卡在信任而不是能力。",
+            "<strong>判断：</strong>同时给桌面应用和 SDK，是吴恩达一贯的教学习惯：先让你用起来，再让你改。",
+            "<strong>判断：</strong>2 万★ 对首登项目不算爆发，但这类基础设施的曲线通常在后半年抬头。"
+          ],
+          "tags": [
+            "desktop-agent",
+            "sdk",
+            "permissions",
+            "local-llm",
+            "harness"
+          ],
+          "rank": 7,
+          "count": 1
+        },
+        {
+          "owner": "Alishahryar1",
+          "name": "free-claude-code",
+          "fullName": "Alishahryar1 / free-claude-code",
+          "org": "Alishahryar1",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "lang": "Python",
+          "langClass": "py",
+          "stars": "77,280",
+          "forks": "12,090",
+          "starsToday": "397",
+          "badge": "新面孔",
+          "description": "🔥 把编码客户端接到任意模型 —— +397★，7.7 万★，第 4 次上榜。12 个 harness（Claude Code、Codex、OpenCode 等）统一路由到任何 provider，AGPL 开源。",
+          "problems": [
+            "<strong>订阅绑死客户端：</strong>买了哪家的套餐，就只能用哪家的工具。",
+            "<strong>换模型要改配置：</strong>每家 SDK 的鉴权、base URL、参数都不一样。",
+            "<strong>成本不可控：</strong>同一个任务用贵模型还是便宜模型，只能靠人试。"
+          ],
+          "usage": [
+            "按 README 选 provider，填对应的 key。",
+            "把客户端指向本地代理端点，Claude Code、Codex、Pi、OpenCode 都能接。",
+            "也能直接用它的 API 或从手机访问，会话与日志由它统一记录。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>它解决的不是技术问题，是商业锁定问题：客户端和模型解耦，议价权回到用户手里。",
+            "<strong>判断：</strong>README 主动声明与 Anthropic 无关，这类项目长期在灰色地带，合规风险要自己评估。",
+            "<strong>判断：</strong>AGPL v3 是把双刃剑：挡住了商业白嫖，也挡住了企业内嵌。"
+          ],
+          "tags": [
+            "proxy",
+            "model-routing",
+            "claude-code",
+            "agpl",
+            "cost"
+          ],
+          "rank": 8,
+          "count": 4
+        },
+        {
+          "owner": "ayghri",
+          "name": "i-have-adhd",
+          "fullName": "ayghri / i-have-adhd",
+          "org": "ayghri",
+          "url": "https://github.com/ayghri/i-have-adhd",
+          "lang": "Python",
+          "langClass": "py",
+          "stars": "64,668",
+          "forks": "3,805",
+          "starsToday": "349",
+          "badge": "新面孔",
+          "description": "🔥 让 agent 别埋答案 —— +349★，6.5 万★，第 4 次上榜。一个技能，强制先给结论、再给编号步骤，把长篇铺垫砍掉。",
+          "problems": [
+            "<strong>回答绕三十行才到重点：</strong>你要的是一个改法，它先讲背景。",
+            "<strong>格式不可控：</strong>每次让它简短，下次又变回小作文。",
+            "<strong>关键步骤被淹没：</strong>真正要执行的命令夹在解释中间，复制都费劲。"
+          ],
+          "usage": [
+            "在 CLI 里说：安装 i-have-adhd 技能，按仓库 AGENTS.md 的说明来。",
+            "装好后它按「行动优先、步骤编号」改写输出。",
+            "不喜欢就删技能文件，零配置、零依赖。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>6.5 万★ 买的不是功能，是「少废话」这一个反 AI 味的诉求。",
+            "<strong>判断：</strong>它反过来说明一个事实：模型输出的默认风格，正在成为工程效率的一部分。",
+            "<strong>判断：</strong>这类极小的行为技能能反复上榜，说明提示词层的红利还没吃完。"
+          ],
+          "tags": [
+            "agent-skills",
+            "output-format",
+            "productivity",
+            "prompting",
+            "ux"
+          ],
+          "rank": 9,
+          "count": 4
+        },
+        {
+          "owner": "ChromeDevTools",
+          "name": "chrome-devtools-mcp",
+          "fullName": "ChromeDevTools / chrome-devtools-mcp",
+          "org": "ChromeDevTools",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "lang": "TypeScript",
+          "langClass": "ts",
+          "stars": "60,981",
+          "forks": "5,042",
+          "starsToday": "345",
+          "badge": "新面孔",
+          "description": "🔥 把 Chrome 调试器交给 agent —— +345★，6.1 万★，第 3 次上榜。性能 trace、网络请求、截图、带源码映射的控制台堆栈，一次全给。",
+          "problems": [
+            "<strong>前端 bug 靠截图猜：</strong>agent 拿到一张图，看不出是布局还是请求慢了。",
+            "<strong>性能问题无从下手：</strong>要它优化首屏，它连 trace 都没有。",
+            "<strong>自动化一碰就碎：</strong>写死的等待时间，改个页面就全崩。"
+          ],
+          "usage": [
+            "<pre><code>npx chrome-devtools-mcp@latest</code></pre> 加进任意 MCP 客户端配置。",
+            "也可以当 CLI 用，直接录制 trace、抓网络请求。",
+            "基于 puppeteer，动作会等结果，不用手写 sleep。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>官方出手做 MCP server，意味着「agent 能调试」被当成浏览器的基础能力，不是插件。",
+            "<strong>判断：</strong>能拿 trace 和源码映射，才让 agent 的性能建议有依据，否则都是猜。",
+            "<strong>判断：</strong>README 明确警告它会把浏览器内容暴露给客户端，接入前先想清楚数据边界。"
+          ],
+          "tags": [
+            "mcp",
+            "chrome-devtools",
+            "debugging",
+            "performance",
+            "automation"
+          ],
+          "rank": 10,
+          "count": 3
+        },
+        {
+          "owner": "karpathy",
+          "name": "autoresearch",
+          "fullName": "karpathy / autoresearch",
+          "org": "karpathy",
+          "url": "https://github.com/karpathy/autoresearch",
+          "lang": "Python",
+          "langClass": "py",
+          "stars": "101,415",
+          "forks": "13,883",
+          "starsToday": "277",
+          "badge": "新面孔",
+          "description": "🔥 让 agent 通宵做研究 —— +277★，10.1 万★，首登。给 agent 一个小型真实训练环境：改代码、训 5 分钟、看指标、保留或丢弃，循环一整夜。",
+          "problems": [
+            "<strong>研究时间被切碎：</strong>调一次超参、跑一次训练、看一眼曲线，一天就没了。",
+            "<strong>实验记录靠人写：</strong>哪次改动带来了提升，事后全靠回忆。",
+            "<strong>agent 缺真实环境：</strong>能写代码的 agent 很多，能跑实验的很少。"
+          ],
+          "usage": [
+            "<pre><code>git clone https://github.com/karpathy/autoresearch</code></pre>，装依赖、下数据。",
+            "不写 Python，改写 program.md 来定义你的「自主研究组织」。",
+            "睡前启动，早上读实验日志，挑出真正有效的改动。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>「你编程 program.md 而不是编程 Python」，是把研究员的角色从执行挪到设计。",
+            "<strong>判断：</strong>单卡 nanochat 这个规模是刻意的：实验能以分钟为单位迭代，才有自动化价值。",
+            "<strong>判断：</strong>README 开头那段关于第 10205 代代码的玩笑，本身就是对这套循环的提醒。"
+          ],
+          "tags": [
+            "autonomous-agents",
+            "research",
+            "training",
+            "single-gpu",
+            "nanochat"
+          ],
+          "rank": 11,
+          "count": 1
+        },
+        {
+          "owner": "cursor",
+          "name": "plugins",
+          "fullName": "cursor / plugins",
+          "org": "cursor",
+          "url": "https://github.com/cursor/plugins",
+          "lang": "TypeScript",
+          "langClass": "ts",
+          "stars": "21,896",
+          "forks": "2,757",
+          "starsToday": "274",
+          "badge": "新面孔",
+          "description": "🔥 Cursor 把 IDE 做成应用商店 —— +274★，2.19 万★，第 8 次上榜。Google 全家桶、Salesforce、GitHub、Playwright、X 都是带 manifest 的插件。",
+          "problems": [
+            "<strong>集成靠自己搓：</strong>接内部工具时每个团队各写一套胶水，不管版本，彼此不兼容。",
+            "<strong>权限边界说不清：</strong>SaaS 授权散在各处脚本里，审计时讲不明白 agent 能碰什么。",
+            "<strong>复用只能复制粘贴：</strong>没有可安装、可升级的分发单元。"
+          ],
+          "usage": [
+            "<pre><code>git clone https://github.com/cursor/plugins</code></pre> 每个目录自带 <pre><code>.cursor-plugin/plugin.json</code></pre>。",
+            "从插件市场直接安装 third_party 下的 github、playwright、salesforce、google-sheets。",
+            "照 create-plugin 脚手架写自己的集成，用 agent-compatibility 校验跨客户端兼容性。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>8 次上榜说明插件分发这条路线已经稳定，剩下的比赛是谁家的 SaaS 先被接进去。",
+            "<strong>判断：</strong>manifest 比裸 MCP server 多出版本、作者、市场三件套，集成层竞争正从协议转向应用商店。",
+            "<strong>判断：</strong>thermos 这类审查插件已经插手 code review，插件规范迟早要补安全边界。"
+          ],
+          "tags": [
+            "cursor",
+            "plugins",
+            "ai-ide",
+            "mcp",
+            "integrations"
+          ],
+          "rank": 12,
+          "count": 8
+        },
+        {
+          "owner": "unslothai",
+          "name": "unsloth",
+          "fullName": "unslothai / unsloth",
+          "org": "unslothai",
+          "url": "https://github.com/unslothai/unsloth",
+          "lang": "Python",
+          "langClass": "py",
+          "stars": "81,213",
+          "forks": "7,675",
+          "starsToday": "181",
+          "badge": "新面孔",
+          "description": "🔥 本地训练与运行 LLM —— +181★，8.1 万★，第 4 次上榜。桌面版三平台直接装，微调、推理、扩散模型一个界面管完。",
+          "problems": [
+            "<strong>微调门槛高：</strong>显存算不准、参数看不懂，跑一次 OOM 一晚上没了。",
+            "<strong>工具链割裂：</strong>训练一套、量化一套、推理再一套，脚本互相不认。",
+            "<strong>云端训练贵：</strong>试错成本按小时计费，调参像在烧钱。"
+          ],
+          "usage": [
+            "从 GitHub releases 下 Windows/macOS/Linux 桌面版。",
+            "选模型与数据集，按显存自动挑 LoRA 参数。",
+            "训完直接在同一个界面里量化、导出、本地对话。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>4 次上榜、日增不高但稳定，说明它的用户是长期在用而不是尝鲜。",
+            "<strong>判断：</strong>把 LoRA、量化、推理塞进一个桌面应用，是把研究工具做成消费软件的那条路。",
+            "<strong>判断：</strong>它同时被别的本地模型项目推荐为量化来源，生态位比星标数更值钱。"
+          ],
+          "tags": [
+            "fine-tuning",
+            "lora",
+            "local-llm",
+            "desktop",
+            "quantization"
+          ],
+          "rank": 13,
+          "count": 4
+        },
+        {
+          "owner": "ggml-org",
+          "name": "llama.cpp",
+          "fullName": "ggml-org / llama.cpp",
+          "org": "ggml-org",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "lang": "C++",
+          "langClass": "cpp",
+          "stars": "137,638",
+          "forks": "26,676",
+          "starsToday": "173",
+          "badge": "新面孔",
+          "description": "🔥 13.8 万★的老底座首次进榜 —— +173★，首登。纯 C/C++ 的 LLM 推理，量化格式 GGUF 就是它推起来的，如今几乎所有本地模型都从它起步。",
+          "problems": [
+            "<strong>推理引擎绑定显卡：</strong>换一台没有独显的机器，模型就跑不动。",
+            "<strong>量化格式各搞一套：</strong>同一份权重在不同引擎里要转来转去。",
+            "<strong>成本不可预测：</strong>云端按 token 计费，本地又不知道要多少内存。"
+          ],
+          "usage": [
+            "<pre><code>brew install llama.cpp</code></pre> 或从 releases 下预编译包。",
+            "拉一个 GGUF 模型，<pre><code>llama-cli -m model.gguf -p \"你好\"</code></pre> 直接跑。",
+            "要服务化就用 llama-server，暴露 OpenAI 兼容接口给客户端。"
+          ],
+          "insights": [
+            "<strong>判断：</strong>发布四年多才第一次进日榜，说明本地推理的受众到今天才够大。",
+            "<strong>判断：</strong>GGUF 成了事实标准，这个位置比任何单点功能都难被替代。",
+            "<strong>判断：</strong>它和 Strata、unsloth 同一天在榜，本地这条线正在从工具变成基础设施。"
+          ],
+          "tags": [
+            "llm-inference",
+            "gguf",
+            "quantization",
+            "cpp",
+            "local"
+          ],
+          "rank": 14,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "前天",
       "icon": "",
       "projects": [
         {
@@ -543,7 +1082,7 @@
     },
     {
       "date": "2026-12-02",
-      "label": "前天",
+      "label": "4天前",
       "icon": "",
       "projects": [
         {
@@ -1082,7 +1621,7 @@
     },
     {
       "date": "2026-11-30",
-      "label": "4天前",
+      "label": "6天前",
       "icon": "",
       "projects": [
         {
@@ -1621,7 +2160,7 @@
     },
     {
       "date": "2026-11-27",
-      "label": "7天前",
+      "label": "9天前",
       "icon": "",
       "projects": [
         {
@@ -2122,7 +2661,7 @@
     },
     {
       "date": "2026-11-24",
-      "label": "10天前",
+      "label": "12天前",
       "icon": "",
       "projects": [
         {
@@ -2585,7 +3124,7 @@
     },
     {
       "date": "2026-11-23",
-      "label": "11天前",
+      "label": "13天前",
       "icon": "",
       "projects": [
         {
@@ -3048,7 +3587,7 @@
     },
     {
       "date": "2026-11-22",
-      "label": "12天前",
+      "label": "14天前",
       "icon": "",
       "projects": [
         {
@@ -3511,7 +4050,7 @@
     },
     {
       "date": "2026-11-21",
-      "label": "13天前",
+      "label": "15天前",
       "icon": "",
       "projects": [
         {
@@ -4012,7 +4551,7 @@
     },
     {
       "date": "2026-11-18",
-      "label": "16天前",
+      "label": "18天前",
       "icon": "",
       "projects": [
         {
@@ -4475,7 +5014,7 @@
     },
     {
       "date": "2026-11-17",
-      "label": "17天前",
+      "label": "19天前",
       "icon": "",
       "projects": [
         {
@@ -5014,7 +5553,7 @@
     },
     {
       "date": "2026-11-13",
-      "label": "21天前",
+      "label": "23天前",
       "icon": "",
       "projects": [
         {
@@ -5515,7 +6054,7 @@
     },
     {
       "date": "2026-11-07",
-      "label": "27天前",
+      "label": "29天前",
       "icon": "",
       "projects": [
         {
@@ -6016,7 +6555,7 @@
     },
     {
       "date": "2026-11-05",
-      "label": "29天前",
+      "label": "31天前",
       "icon": "",
       "projects": [
         {
@@ -6555,7 +7094,7 @@
     },
     {
       "date": "2026-11-03",
-      "label": "31天前",
+      "label": "33天前",
       "icon": "",
       "projects": [
         {
@@ -7094,7 +7633,7 @@
     },
     {
       "date": "2026-11-01",
-      "label": "33天前",
+      "label": "35天前",
       "icon": "",
       "projects": [
         {
@@ -7595,7 +8134,7 @@
     },
     {
       "date": "2026-10-28",
-      "label": "37天前",
+      "label": "39天前",
       "icon": "",
       "projects": [
         {
@@ -8134,7 +8673,7 @@
     },
     {
       "date": "2026-10-24",
-      "label": "41天前",
+      "label": "43天前",
       "icon": "",
       "projects": [
         {
@@ -8445,7 +8984,7 @@
     },
     {
       "date": "2026-10-21",
-      "label": "44天前",
+      "label": "46天前",
       "icon": "",
       "projects": [
         {
@@ -8946,7 +9485,7 @@
     },
     {
       "date": "2026-10-19",
-      "label": "46天前",
+      "label": "48天前",
       "icon": "",
       "projects": [
         {
@@ -9371,7 +9910,7 @@
     },
     {
       "date": "2026-10-18",
-      "label": "47天前",
+      "label": "49天前",
       "icon": "",
       "projects": [
         {
@@ -9872,7 +10411,7 @@
     },
     {
       "date": "2026-10-17",
-      "label": "48天前",
+      "label": "50天前",
       "icon": "",
       "projects": [
         {
@@ -10373,7 +10912,7 @@
     },
     {
       "date": "2026-10-15",
-      "label": "50天前",
+      "label": "52天前",
       "icon": "",
       "projects": [
         {
@@ -10836,7 +11375,7 @@
     },
     {
       "date": "2026-10-11",
-      "label": "54天前",
+      "label": "56天前",
       "icon": "",
       "projects": [
         {
@@ -11337,7 +11876,7 @@
     },
     {
       "date": "2026-10-09",
-      "label": "56天前",
+      "label": "58天前",
       "icon": "",
       "projects": [
         {
@@ -11686,7 +12225,7 @@
     },
     {
       "date": "2026-09-29",
-      "label": "66天前",
+      "label": "68天前",
       "icon": "",
       "projects": [
         {
@@ -12149,7 +12688,7 @@
     },
     {
       "date": "2026-09-28",
-      "label": "67天前",
+      "label": "69天前",
       "icon": "",
       "projects": [
         {
@@ -12460,7 +12999,7 @@
     },
     {
       "date": "2026-09-27",
-      "label": "68天前",
+      "label": "70天前",
       "icon": "",
       "projects": [
         {
@@ -12809,7 +13348,7 @@
     },
     {
       "date": "2026-09-24",
-      "label": "71天前",
+      "label": "73天前",
       "icon": "",
       "projects": [
         {
@@ -13234,7 +13773,7 @@
     },
     {
       "date": "2026-09-23",
-      "label": "72天前",
+      "label": "74天前",
       "icon": "",
       "projects": [
         {
@@ -13545,7 +14084,7 @@
     },
     {
       "date": "2026-09-21",
-      "label": "74天前",
+      "label": "76天前",
       "icon": "",
       "projects": [
         {
@@ -13932,7 +14471,7 @@
     },
     {
       "date": "2026-09-20",
-      "label": "75天前",
+      "label": "77天前",
       "icon": "",
       "projects": [
         {
@@ -14357,7 +14896,7 @@
     },
     {
       "date": "2026-09-19",
-      "label": "76天前",
+      "label": "78天前",
       "icon": "",
       "projects": [
         {
@@ -14820,7 +15359,7 @@
     },
     {
       "date": "2026-09-18",
-      "label": "77天前",
+      "label": "79天前",
       "icon": "",
       "projects": [
         {
@@ -15283,7 +15822,7 @@
     },
     {
       "date": "2026-09-17",
-      "label": "78天前",
+      "label": "80天前",
       "icon": "",
       "projects": [
         {
@@ -15822,7 +16361,7 @@
     },
     {
       "date": "2026-09-10",
-      "label": "85天前",
+      "label": "87天前",
       "icon": "",
       "projects": [
         {
@@ -16285,7 +16824,7 @@
     },
     {
       "date": "2026-09-08",
-      "label": "87天前",
+      "label": "89天前",
       "icon": "",
       "projects": [
         {
@@ -16748,7 +17287,7 @@
     },
     {
       "date": "2026-08-31",
-      "label": "95天前",
+      "label": "97天前",
       "icon": "",
       "projects": [
         {
@@ -17211,7 +17750,7 @@
     },
     {
       "date": "2026-08-30",
-      "label": "96天前",
+      "label": "98天前",
       "icon": "",
       "projects": [
         {
@@ -17636,7 +18175,7 @@
     },
     {
       "date": "2026-08-29",
-      "label": "97天前",
+      "label": "99天前",
       "icon": "",
       "projects": [
         {
@@ -18099,7 +18638,7 @@
     },
     {
       "date": "2026-08-28",
-      "label": "98天前",
+      "label": "100天前",
       "icon": "",
       "projects": [
         {
@@ -18486,7 +19025,7 @@
     },
     {
       "date": "2026-08-27",
-      "label": "99天前",
+      "label": "101天前",
       "icon": "",
       "projects": [
         {
@@ -18949,7 +19488,7 @@
     },
     {
       "date": "2026-08-26",
-      "label": "100天前",
+      "label": "102天前",
       "icon": "",
       "projects": [
         {
@@ -19400,7 +19939,7 @@
     },
     {
       "date": "2026-08-25",
-      "label": "101天前",
+      "label": "103天前",
       "icon": "",
       "projects": [
         {
@@ -19814,7 +20353,7 @@
     },
     {
       "date": "2026-08-23",
-      "label": "103天前",
+      "label": "105天前",
       "icon": "",
       "projects": [
         {
@@ -20191,7 +20730,7 @@
     },
     {
       "date": "2026-08-20",
-      "label": "106天前",
+      "label": "108天前",
       "icon": "",
       "projects": [
         {
@@ -20494,7 +21033,7 @@
     },
     {
       "date": "2026-08-19",
-      "label": "107天前",
+      "label": "109天前",
       "icon": "",
       "projects": [
         {
@@ -20834,7 +21373,7 @@
     },
     {
       "date": "2026-08-18",
-      "label": "108天前",
+      "label": "110天前",
       "icon": "",
       "projects": [
         {
@@ -21137,7 +21676,7 @@
     },
     {
       "date": "2026-08-17",
-      "label": "109天前",
+      "label": "111天前",
       "icon": "",
       "projects": [
         {
@@ -21403,7 +21942,7 @@
     },
     {
       "date": "2026-08-16",
-      "label": "110天前",
+      "label": "112天前",
       "icon": "",
       "projects": [
         {
@@ -21669,7 +22208,7 @@
     },
     {
       "date": "2026-08-14",
-      "label": "112天前",
+      "label": "114天前",
       "icon": "",
       "projects": [
         {
@@ -21935,7 +22474,7 @@
     },
     {
       "date": "2026-08-13",
-      "label": "113天前",
+      "label": "115天前",
       "icon": "",
       "projects": [
         {
@@ -22201,7 +22740,7 @@
     },
     {
       "date": "2026-08-10",
-      "label": "116天前",
+      "label": "118天前",
       "icon": "",
       "projects": [
         {
@@ -22467,7 +23006,7 @@
     },
     {
       "date": "2026-08-08",
-      "label": "118天前",
+      "label": "120天前",
       "icon": "",
       "projects": [
         {
@@ -22733,7 +23272,7 @@
     },
     {
       "date": "2026-08-06",
-      "label": "120天前",
+      "label": "122天前",
       "icon": "",
       "projects": [
         {
@@ -22999,7 +23538,7 @@
     },
     {
       "date": "2026-07-30",
-      "label": "127天前",
+      "label": "129天前",
       "icon": "",
       "projects": [
         {
@@ -23265,7 +23804,7 @@
     },
     {
       "date": "2026-07-29",
-      "label": "128天前",
+      "label": "130天前",
       "icon": "",
       "projects": [
         {
@@ -23531,7 +24070,7 @@
     },
     {
       "date": "2026-07-28",
-      "label": "129天前",
+      "label": "131天前",
       "icon": "",
       "projects": [
         {
@@ -23797,7 +24336,7 @@
     },
     {
       "date": "2026-07-22",
-      "label": "135天前",
+      "label": "137天前",
       "icon": "",
       "projects": [
         {
@@ -23983,7 +24522,7 @@
     },
     {
       "date": "2026-07-19",
-      "label": "138天前",
+      "label": "140天前",
       "icon": "",
       "projects": [
         {
@@ -24175,7 +24714,7 @@
     },
     {
       "date": "2026-07-17",
-      "label": "140天前",
+      "label": "142天前",
       "icon": "",
       "projects": [
         {
@@ -24367,7 +24906,7 @@
     },
     {
       "date": "2026-07-14",
-      "label": "143天前",
+      "label": "145天前",
       "icon": "",
       "projects": [
         {
@@ -24559,7 +25098,7 @@
     },
     {
       "date": "2026-07-13",
-      "label": "144天前",
+      "label": "146天前",
       "icon": "",
       "projects": [
         {
@@ -24751,7 +25290,7 @@
     },
     {
       "date": "2026-07-11",
-      "label": "146天前",
+      "label": "148天前",
       "icon": "",
       "projects": [
         {
@@ -24943,7 +25482,7 @@
     },
     {
       "date": "2026-07-07",
-      "label": "150天前",
+      "label": "152天前",
       "icon": "",
       "projects": [
         {
@@ -25135,7 +25674,7 @@
     },
     {
       "date": "2026-07-06",
-      "label": "151天前",
+      "label": "153天前",
       "icon": "",
       "projects": [
         {
@@ -25327,7 +25866,7 @@
     },
     {
       "date": "2026-07-04",
-      "label": "153天前",
+      "label": "155天前",
       "icon": "",
       "projects": [
         {
@@ -25519,7 +26058,7 @@
     },
     {
       "date": "2026-07-02",
-      "label": "155天前",
+      "label": "157天前",
       "icon": "",
       "projects": [
         {
@@ -25711,7 +26250,7 @@
     },
     {
       "date": "2026-07-01",
-      "label": "156天前",
+      "label": "158天前",
       "icon": "",
       "projects": [
         {
@@ -25903,7 +26442,7 @@
     },
     {
       "date": "2026-06-30",
-      "label": "157天前",
+      "label": "159天前",
       "icon": "",
       "projects": [
         {
@@ -26095,7 +26634,7 @@
     },
     {
       "date": "2026-06-28",
-      "label": "159天前",
+      "label": "161天前",
       "icon": "",
       "projects": [
         {
@@ -26287,7 +26826,7 @@
     },
     {
       "date": "2026-06-27",
-      "label": "160天前",
+      "label": "162天前",
       "icon": "",
       "projects": [
         {
@@ -26479,7 +27018,7 @@
     },
     {
       "date": "2026-06-26",
-      "label": "161天前",
+      "label": "163天前",
       "icon": "",
       "projects": [
         {
@@ -26671,7 +27210,7 @@
     },
     {
       "date": "2026-06-25",
-      "label": "162天前",
+      "label": "164天前",
       "icon": "",
       "projects": [
         {
@@ -26863,7 +27402,7 @@
     },
     {
       "date": "2026-06-21",
-      "label": "166天前",
+      "label": "168天前",
       "icon": "",
       "projects": [
         {
@@ -27055,7 +27594,7 @@
     },
     {
       "date": "2026-06-20",
-      "label": "167天前",
+      "label": "169天前",
       "icon": "",
       "projects": [
         {
@@ -27247,7 +27786,7 @@
     },
     {
       "date": "2026-06-19",
-      "label": "168天前",
+      "label": "170天前",
       "icon": "",
       "projects": [
         {
@@ -27439,7 +27978,7 @@
     },
     {
       "date": "2026-06-18",
-      "label": "169天前",
+      "label": "171天前",
       "icon": "",
       "projects": [
         {
@@ -27630,7 +28169,7 @@
     },
     {
       "date": "2026-06-17",
-      "label": "170天前",
+      "label": "172天前",
       "icon": "",
       "projects": [
         {
@@ -27822,7 +28361,7 @@
     },
     {
       "date": "2026-06-15",
-      "label": "172天前",
+      "label": "174天前",
       "icon": "",
       "projects": [
         {
@@ -28014,7 +28553,7 @@
     },
     {
       "date": "2026-06-14",
-      "label": "173天前",
+      "label": "175天前",
       "icon": "",
       "projects": [
         {
@@ -28206,7 +28745,7 @@
     },
     {
       "date": "2026-06-13",
-      "label": "174天前",
+      "label": "176天前",
       "icon": "",
       "projects": [
         {
@@ -28398,7 +28937,7 @@
     },
     {
       "date": "2026-06-12",
-      "label": "175天前",
+      "label": "177天前",
       "icon": "",
       "projects": [
         {
@@ -28590,7 +29129,7 @@
     },
     {
       "date": "2026-06-10",
-      "label": "177天前",
+      "label": "179天前",
       "icon": "",
       "projects": [
         {
@@ -28783,7 +29322,7 @@
     },
     {
       "date": "2026-06-09",
-      "label": "178天前",
+      "label": "180天前",
       "icon": "",
       "projects": [
         {
@@ -28976,7 +29515,7 @@
     },
     {
       "date": "2026-06-08",
-      "label": "179天前",
+      "label": "181天前",
       "icon": "",
       "projects": [
         {
@@ -29169,7 +29708,7 @@
     },
     {
       "date": "2026-06-06",
-      "label": "181天前",
+      "label": "183天前",
       "icon": "",
       "projects": [
         {
@@ -29362,7 +29901,7 @@
     },
     {
       "date": "2026-06-05",
-      "label": "182天前",
+      "label": "184天前",
       "icon": "",
       "projects": [
         {
@@ -29560,7 +30099,7 @@
     },
     {
       "date": "2026-06-04",
-      "label": "183天前",
+      "label": "185天前",
       "icon": "",
       "projects": [
         {
@@ -29757,7 +30296,7 @@
     },
     {
       "date": "2026-06-03",
-      "label": "184天前",
+      "label": "186天前",
       "icon": "",
       "projects": [
         {
@@ -29954,7 +30493,7 @@
     },
     {
       "date": "2026-06-02",
-      "label": "185天前",
+      "label": "187天前",
       "icon": "",
       "projects": [
         {
@@ -30151,7 +30690,7 @@
     },
     {
       "date": "2026-05-31",
-      "label": "187天前",
+      "label": "189天前",
       "icon": "",
       "projects": [
         {
@@ -30349,7 +30888,7 @@
     },
     {
       "date": "2026-05-30",
-      "label": "188天前",
+      "label": "190天前",
       "icon": "",
       "projects": [
         {
@@ -30544,7 +31083,7 @@
     },
     {
       "date": "2026-05-29",
-      "label": "189天前",
+      "label": "191天前",
       "icon": "",
       "projects": [
         {
@@ -30739,7 +31278,7 @@
     },
     {
       "date": "2026-05-28",
-      "label": "190天前",
+      "label": "192天前",
       "icon": "",
       "projects": [
         {
@@ -30935,7 +31474,7 @@
     },
     {
       "date": "2026-05-26",
-      "label": "192天前",
+      "label": "194天前",
       "icon": "",
       "projects": [
         {
@@ -31131,7 +31670,7 @@
     },
     {
       "date": "2026-05-25",
-      "label": "193天前",
+      "label": "195天前",
       "icon": "",
       "projects": [
         {
@@ -31325,7 +31864,7 @@
     },
     {
       "date": "2026-05-24",
-      "label": "194天前",
+      "label": "196天前",
       "icon": "",
       "projects": [
         {
@@ -31523,7 +32062,7 @@
     },
     {
       "date": "2026-05-22",
-      "label": "196天前",
+      "label": "198天前",
       "icon": "",
       "projects": [
         {
@@ -31725,7 +32264,7 @@
     },
     {
       "date": "2026-05-21",
-      "label": "197天前",
+      "label": "199天前",
       "icon": "",
       "projects": [
         {
@@ -31927,7 +32466,7 @@
     },
     {
       "date": "2026-05-20",
-      "label": "198天前",
+      "label": "200天前",
       "icon": "",
       "projects": [
         {
@@ -32129,7 +32668,7 @@
     },
     {
       "date": "2026-05-19",
-      "label": "199天前",
+      "label": "201天前",
       "icon": "",
       "projects": [
         {
@@ -32331,7 +32870,7 @@
     },
     {
       "date": "2026-05-18",
-      "label": "200天前",
+      "label": "202天前",
       "icon": "",
       "projects": [
         {
@@ -32533,7 +33072,7 @@
     },
     {
       "date": "2026-05-17",
-      "label": "201天前",
+      "label": "203天前",
       "icon": "",
       "projects": [
         {
@@ -32735,7 +33274,7 @@
     },
     {
       "date": "2026-05-16",
-      "label": "202天前",
+      "label": "204天前",
       "icon": "",
       "projects": [
         {
@@ -32937,7 +33476,7 @@
     },
     {
       "date": "2026-05-12",
-      "label": "206天前",
+      "label": "208天前",
       "icon": "",
       "projects": [
         {
@@ -33137,7 +33676,7 @@
     },
     {
       "date": "2026-05-13",
-      "label": "205天前",
+      "label": "207天前",
       "icon": "",
       "projects": [
         {
@@ -33333,7 +33872,7 @@
     },
     {
       "date": "2026-05-12",
-      "label": "206天前",
+      "label": "208天前",
       "icon": "",
       "projects": [
         {
