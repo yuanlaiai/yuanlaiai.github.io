@@ -17,27 +17,43 @@ var articles = (typeof window !== 'undefined' && window.siteData && window.siteD
 var projects = [
   {
     id: 1,
-    icon: '⚡',
-    name: '高并发分布式缓存系统',
-    desc: '基于 Go + Redis + Raft 共识算法构建的分布式缓存系统，支持百万级 QPS，具备自动故障转移和水平扩容能力。',
-    stack: ['Go', 'Redis', 'Kubernetes', 'gRPC', 'Raft'],
-    stars: '520+',
+    icon: '📄',
+    name: 'ResumeCraft 简历工坊',
+    desc: '38 套模板、AI 辅助写作、数据不出浏览器的纯前端简历工具。',
+    stack: ['React', 'TypeScript', 'Vite'],
+    url: 'https://github.com/yuanlaiai/resume',
   },
   {
     id: 2,
-    icon: '🧩',
-    name: '开源 React UI 组件库',
-    desc: '基于 React + TypeScript 打造的高质量 UI 组件库，完整 Storybook 文档，覆盖 60+ 组件，支持主题定制。',
-    stack: ['React', 'TypeScript', 'Storybook', 'Vitest'],
-    stars: '310+',
+    icon: '🎯',
+    name: 'Resume2Offer',
+    desc: '用一份简历生成 AI 面试复习计划的教练。',
+    stack: ['React', 'Express', 'LLM'],
+    url: 'https://github.com/yuanlaiai/Resume2Offer',
   },
   {
     id: 3,
-    icon: '📊',
-    name: '云原生应用监控平台',
-    desc: '集成 Prometheus + Grafana + OpenTelemetry 的一站式可观测性平台，支持链路追踪、指标聚合和智能告警。',
-    stack: ['React', 'Node.js', 'Prometheus', 'Docker'],
-    stars: '180+',
+    icon: '🎬',
+    name: 'FramePick',
+    desc: '一个链接，取走视频、音频、封面和文案。',
+    stack: ['FastAPI', 'Whisper', 'yt-dlp'],
+    url: 'https://github.com/yuanlaiai/framepick',
+  },
+  {
+    id: 4,
+    icon: '🎥',
+    name: 'FrameForge AI',
+    desc: '给技术新闻和 GitHub 项目做视频的 AI 生产工作台。',
+    stack: ['TypeScript', 'LLM'],
+    url: 'https://github.com/yuanlaiai/frameforge-ai',
+  },
+  {
+    id: 5,
+    icon: '🐒',
+    name: '猿来AI 本站',
+    desc: '每天自动抓趋势、生成中文解读、发文章的静态站流水线。',
+    stack: ['Python', '静态站', '自动化'],
+    url: 'https://github.com/yuanlaiai/yuanlaiai.github.io',
   },
 ];
 
@@ -415,17 +431,16 @@ function renderProjects() {
   var grid = document.getElementById('projectsGrid');
   if (!grid) return;
   grid.innerHTML = projects.map(function(p, i) {
-    return '<div class="project-card reveal" style="transition-delay: ' + (i * 0.1) + 's">' +
+    return '<a class="project-card reveal" href="' + p.url + '" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;transition-delay: ' + (i * 0.1) + 's">' +
       '<div class="project-header">' +
         '<div class="project-icon">' + p.icon + '</div>' +
-        '<div class="project-stars"><span class="star-icon">★</span> ' + p.stars + '</div>' +
       '</div>' +
       '<h3 class="project-name">' + p.name + '</h3>' +
       '<p class="project-desc">' + p.desc + '</p>' +
       '<div class="project-stack">' +
         p.stack.map(function(s) { return '<span class="stack-tag">' + s + '</span>'; }).join('') +
       '</div>' +
-    '</div>';
+    '</a>';
   }).join('');
   observeReveal();
 }
