@@ -51,11 +51,11 @@ var _hmt = _hmt || [];
     </a>
     <div class="nav-links" id="navLinks">
       <a href="#home" class="nav-link active">首页</a>
+      <a href="#projects" class="nav-link">产品</a>
+      <a href="#trending" class="nav-link">AI技术雷达</a>
+      <a href="#articles" class="nav-link">技术解读</a>
+      <a href="#prompts" class="nav-link">AI工作流</a>
       <a href="awesome-ai-tools/" class="nav-link">AI工具</a>
-      <a href="#trending" class="nav-link">AI热点</a>
-      <a href="#prompts" class="nav-link">Prompt</a>
-      <a href="#articles" class="nav-link">文章</a>
-      <a href="#projects" class="nav-link">项目</a>
       <a href="#about" class="nav-link">关于</a>
     </div>
     <div class="nav-right">
@@ -133,13 +133,27 @@ var _hmt = _hmt || [];
   </div>
 </div>
 
+<!-- Projects Section -->
+<section id="projects" class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">// 产品实验室</div>
+      <h2 class="section-title">🧪 产品实验室</h2>
+      <p class="section-subtitle">研究完就动手，做完就开源。</p>
+    </div>
+    <div class="projects-grid" id="projectsGrid">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
 <!-- AI Hot Trends Section -->
 <section id="trending" class="section">
   <div class="container">
     <div class="section-header">
-      <div class="section-label">// 每日追踪</div>
-      <h2 class="section-title">🔥 GitHub AI 热点</h2>
-      <p class="section-subtitle">每天精选 GitHub Trending 上最值得关注的 AI 项目，帮你跟上 AI 时代</p>
+      <div class="section-label">// 技术雷达</div>
+      <h2 class="section-title">📡 AI 技术雷达</h2>
+      <p class="section-subtitle" data-stat="radarSubtitle">—</p>
     </div>
     <div id="trendingTopic" style="display:none"></div>
     <div id="trendingTimeline">
@@ -148,13 +162,33 @@ var _hmt = _hmt || [];
   </div>
 </section>
 
-<!-- Curated Prompts Section -->
-<section id="prompts" class="section section-alt">
+<!-- Articles Section -->
+<section id="articles" class="section section-alt">
   <div class="container">
     <div class="section-header">
-      <div class="section-label">// 精选 Prompt</div>
-      <h2 class="section-title">💬 Prompt 模板库</h2>
-      <p class="section-subtitle">精选高质量 AI 提示词，点击卡片查看详情，一键复制使用</p>
+      <div class="section-label">// 技术解读</div>
+      <h2 class="section-title">📝 技术解读</h2>
+      <p class="section-subtitle">拆开看，AI 是怎么被做出来的</p>
+    </div>
+    <div class="filter-tags" id="filterTags">
+      <!-- Dynamically rendered from article tags -->
+    </div>
+    <div class="articles-grid" id="articlesGrid">
+      <!-- Rendered by JS -->
+    </div>
+    <div style="text-align:center;margin-top:36px">
+      <a href="articles.html" class="btn-more">📚 更多文章 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- Curated Prompts Section -->
+<section id="prompts" class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">// 工作流</div>
+      <h2 class="section-title">🛠 AI 工作流</h2>
+      <p class="section-subtitle">把研究出来的用法沉淀成可复用的 Prompt</p>
     </div>
     <div class="filter-tags" id="promptFilterTags">
       <!-- Rendered by JS -->
@@ -181,40 +215,6 @@ var _hmt = _hmt || [];
     </div>
   </div>
 </div>
-
-<!-- Articles Section -->
-<section id="articles" class="section section-alt">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-label">// 知识分享</div>
-      <h2 class="section-title">📝 技术文章</h2>
-      <p class="section-subtitle">让AI从黑盒变成你的得力助手</p>
-    </div>
-    <div class="filter-tags" id="filterTags">
-      <!-- Dynamically rendered from article tags -->
-    </div>
-    <div class="articles-grid" id="articlesGrid">
-      <!-- Rendered by JS -->
-    </div>
-    <div style="text-align:center;margin-top:36px">
-      <a href="articles.html" class="btn-more">📚 更多文章 →</a>
-    </div>
-  </div>
-</section>
-
-<!-- Projects Section -->
-<section id="projects" class="section">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-label">// 开源作品</div>
-      <h2 class="section-title">💻 精选项目</h2>
-      <p class="section-subtitle">用代码参与 AI 时代</p>
-    </div>
-    <div class="projects-grid" id="projectsGrid">
-      <!-- Rendered by JS -->
-    </div>
-  </div>
-</section>
 
 <!-- About Section -->
 <section id="about" class="section section-alt">
