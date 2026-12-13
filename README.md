@@ -1,6 +1,6 @@
 # 🐒 猿来AI · yuanlaiai.github.io
 
-> 一只想让人人秒懂 AI 的猿 — AI 科普 × GitHub 趋势解读
+> 研究 AI，也把 AI 做成产品 — AI 技术研究 × 产品实践
 
 一个基于 GitHub Pages 的静态网站，每日自动追踪 GitHub Trending 上的 AI 项目，提供中文深度解读，并发布原创 AI 分析文章。
 
@@ -123,6 +123,5 @@ GitHub Pages 自动部署
 
 - 网站：https://yuanlaiai.github.io
 - 公众号：猿来AI
-- 微信：yuanlaiai
 - GitHub：https://github.com/yuanlaiai
 
