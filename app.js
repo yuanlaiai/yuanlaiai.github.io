@@ -430,6 +430,48 @@ function renderProjects() {
   observeReveal();
 }
 
+// ── Site Stats (Dynamic) ──────────────────────
+
+function computeSiteStats(siteData, products) {
+  var wordCount = 0;
+  siteData.articles.forEach(function(a) {
+    wordCount += a.content.replace(/<[^>]+>/g, '').length;
+  });
+  var urlSet = {};
+  siteData.days.forEach(function(day) {
+    (day.projects || []).forEach(function(p) {
+      if (p.url) urlSet[p.url] = true;
+    });
+  });
+  return {
+    articleCount: siteData.articles.length,
+    wordCount: wordCount,
+    dayCount: siteData.days.length,
+    projectCount: Object.keys(urlSet).length,
+    productCount: products.length
+  };
+}
+
+function renderStats() {
+  if (!window.siteData) return;
+  var stats = computeSiteStats(window.siteData, projects);
+
+  function setText(attr, val) {
+    var els = document.querySelectorAll('[data-stat="' + attr + '"]');
+    for (var i = 0; i < els.length; i++) els[i].textContent = val;
+  }
+  setText('articles', stats.articleCount);
+  setText('days', stats.dayCount);
+  setText('projects', stats.projectCount);
+  setText('products', stats.productCount);
+
+  var labelEl = document.querySelector('[data-stat-label="articles"]');
+  if (labelEl) labelEl.textContent = '篇原创 · ' + Math.floor(stats.wordCount / 10000) + ' 万字';
+
+  var subtitleEl = document.querySelector('[data-stat="radarSubtitle"]');
+  if (subtitleEl) subtitleEl.textContent = stats.dayCount + ' 天不间断，' + stats.projectCount + ' 个项目的起落。';
+}
+
 // ── Scroll Reveal Animation ─────────────────
 
 var _revealObserver = null;
@@ -828,6 +870,7 @@ document.addEventListener('DOMContentLoaded', function() {
   renderFilters();
   renderArticles();
   renderProjects();
+  renderStats();
   loadPrompts();
   initBgParticles();
 });
